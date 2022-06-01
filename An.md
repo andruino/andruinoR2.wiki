@@ -43,7 +43,7 @@ As within a local network each topic of each robot must have a different name, t
 
 •  **/andruinoXXX/camera/image/compressed** returns a message of type sensor_msgs/CompressedImage containing the compressed android camera image. Image that can be displayed with the command rosrun image_view image_view image:=/anduinoXX/camera/image compressed as shown in the following image.
 
- • ** /andruinoXXX/distance** returns a message of type std_msgs/String giving the values ​​of the sensors and the status of the Arduino firmware program, according to the serial character protocol. 
+ •  ** /andruinoXXX/distance** returns a message of type std_msgs/String giving the values ​​of the sensors and the status of the Arduino firmware program, according to the serial character protocol. 
       
 •  **/andruinoXXX/hc_sr04_Y**, where Y=1,2,3 returns a message of type sensor_msgs/range giving the distance to an object measured by the corresponding ultrasonic sensor Y.
 
