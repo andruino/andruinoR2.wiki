@@ -7,7 +7,10 @@ To know how to install a program in Arduino you can consult https://www.arduino.
 
 ### Firmware functions
 
-The Arduino firmware contains a simple and approximate low-level model that allows the conversion of linear and angular velocities to PWM values (model parameters being adjustable from ROS using rosparam commands) and low-level control. Firmware also implements calibration and test modes, as well as sends the values ​​of the ultrasonic and light sensors to the Android.
+The Arduino firmware contains a simple and approximate low-level model that allows the conversion of linear and angular velocities to PWM values  and low-level control. Firmware also implements calibration and test modes, as well as sends the values ​​of the ultrasonic and light sensors to the Android.
+
+### Parameters lists (adjustable from ROS using "rosparam set" commands)
+
  
 
 Communication between Android and Arduino is implemented via a serial protocol.
