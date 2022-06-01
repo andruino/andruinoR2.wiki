@@ -34,5 +34,5 @@ Parameters are adjustable from ROS using "rosparam set" command.
  
 
 ### Android - Arduino communication
-Communication between Android and Arduino is implemented via a serial protocol over OTG-Bus
+Communication between Android and Arduino is implemented via a serial protocol over OTG-Bus. Can be inspected connecting Arduino running the firmware to the Serial Monitor tool on Arduino IDE.
 
