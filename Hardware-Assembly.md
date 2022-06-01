@@ -1,4 +1,6 @@
-To join the CIC 21-135 robotic base to the electronics, a 15 cm piece of cable duct (40x70mm) is used.
+This section assumes that you are working with the original robotic base (CIC 21-135 Six Leg Walking Gearbox Kit). Any other robotic base can be used in a similar way, since only 4 power cables connect the electronics to the motors, without encoders.
+
+* To join the CIC 21-135 robotic base to the electronics, a 15 cm piece of cable duct (40x70mm) is used.
 
 * To facilitate the assembly, a template was created to make the holes https://github.com/andruino/andruinoR2/blob/master/hardware/AndruinoCanaletaMecanizado.pdf
 
