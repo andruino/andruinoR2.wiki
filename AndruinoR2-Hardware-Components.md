@@ -13,4 +13,6 @@ can be replaced by any robotic base (only the motor power cables connect the bas
 >>> * 3 Resistor 10 Kohm 1/4 W
 >>> * 1 Straight Male Pin Header
 >>> * 1 Straight Female Pin Header
->>> * 1 4 AAA battery holder
+>>> * 1 AAA 4 battery holder
+
+Original prices when the project was developed (2016-2017) can be found at [http://wiki.ros.org/andruino] (http://wiki.ros.org/andruino)
