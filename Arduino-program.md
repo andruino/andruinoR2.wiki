@@ -30,7 +30,7 @@ Parameters are adjustable from ROS using "rosparam set" command.
 *  KiSpin Constant value PID integral for pure spin movement
 *  KdSpin Constant value PID derivative for pure spin movement
 *  PWMAX Max PWM value
-*  PWMMIN Min PWM value
+*  PWMIN Min PWM value
  
 
 ### Android - Arduino communication
