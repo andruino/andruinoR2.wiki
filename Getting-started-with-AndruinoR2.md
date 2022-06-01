@@ -28,5 +28,6 @@ You should pay attention to the firewalls and security settings of your network 
 >> * "rostopic pub /cmd std_msgs/String iiimmm-250ww-250ww##" get a backward movement
 
 If the movements do not correspond to those indicated, rearrange the cables coming from the motors on the shield.
-11) rosrun image_view image_view image:=/camera/image compressed
+11) On the PC, execute command "rosrun image_view image_view image:=/camera/image compressed" to view the robot (cellular phone) camera on the PC screen.
+
  
