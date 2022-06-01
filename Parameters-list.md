@@ -1,7 +1,7 @@
-   //1-2 Factores de corrección entre la velocidad dada en el comando y la que se debe aplicar para que en la práctica se obtenga la deseada en el robot real
+## 1-2 Factores de corrección entre la velocidad dada en el comando y la que se debe aplicar para que en la práctica se obtenga la deseada en el robot real
   Kvel = 1.1; // Factor de corrección de la velocidad lineal
   Komega = 1.0; // Factor de corrección de la velocidad angular
-  //3-5 Parámetros del modelo cinemático
+## 3-5 Parámetros del modelo cinemático
   Kssr = 8.34; //Modificación del radio de las ruedas, para hacer equivalente el modelo Skid Steer al Diferencial
   Kssb = 1.65; //Modificación de la distancia entre ruedas, para hacer equivalente el modelo Skid Steer al Diferencial
   KssIccr = 1; //Modificación del radio de curvatura, para hacer equivalente el modelo Skid Steer al Diferencial
