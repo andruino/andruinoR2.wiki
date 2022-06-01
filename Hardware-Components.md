@@ -1,6 +1,6 @@
 * [Arduino UNO](https://store.arduino.cc/products/arduino-uno-rev3)
 * Android cellular phone
-* AndruinoR2 shield
+* AndruinoR2 shield (all components are soldering through hole soldering, no SMD components)
 > * Schematic and PCB could be find in [AndruinoR2 Fritzing page](https://fritzing.org/projects/andruino)
 > * Part list 
 >>>  * 1 [CIC Six Leg Walking Gearbox Kit](http://www.rapidonline.com/cic-six-leg-walking-gearbox-kit-single-70-0670) Discontinued, but it
