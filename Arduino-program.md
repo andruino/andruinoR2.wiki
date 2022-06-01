@@ -33,4 +33,6 @@ Parameters are adjustable from ROS using "rosparam set" command.
 *  PWMMIN Min PWM value
  
 
-Communication between Android and Arduino is implemented via a serial protocol.
+### Android - Arduino communication
+Communication between Android and Arduino is implemented via a serial protocol over OTG-Bus
+
