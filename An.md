@@ -4,7 +4,7 @@ Android program was developed in Eclipse with Android Development Tools (ADT) pl
 
 ## Code functions
 
-###Nodes
+### Nodes
 
 Code implements the following **ROS nodes**:
 
@@ -18,7 +18,7 @@ Code implements the following **ROS nodes**:
 • andruino_driver_levels: publishes and sends to Arduino a measurement of the distance (not metric) to the origin (where the equipment was turned on) based on the power of the access points that surround the robot, it is disabled (the code is commented) because it raises consumption of the application, but it remains that way in case it becomes useful in future versions.
 • andruino_driver_nav_sat_fix: publish GPS data, as Andruino R2 is an indoor robot it is disabled (the code is commented out, but it remains that way in case it will be useful in future versions).
 
-###Topics
+### Topics
 
 As within a local network each topic of each robot must have a different name, the topic name begins with the term "andruino" along with the last octet of the IP address. Thus, a topic that publishes the data of a "sensor" and that runs on a mobile connected to a local network with IP 192.168.1.113 will be named /android113/senso
 
