@@ -2,4 +2,5 @@
 * Android cellular phone
 * AndruinoR2 shield
 > * Schematic and PCB could be find in [AndruinoR2 Fritzing page](https://fritzing.org/projects/andruino)
-> * Part list  
+> * Part list 
+>>  
