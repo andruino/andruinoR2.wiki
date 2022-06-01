@@ -41,4 +41,6 @@ If the movements do not correspond to those indicated, rearrange the cables comi
 
 11) On the PC, execute command "rosrun image_view image_view image:=/camera/image compressed" to view the robot (cellular phone) camera on the PC screen.
 
+12) Analyze the protocols used in ROS using Wireshark.
+
  
