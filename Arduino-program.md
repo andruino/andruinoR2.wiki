@@ -7,10 +7,30 @@ To know how to install a program in Arduino you can consult https://www.arduino.
 
 ### Firmware functions
 
-The Arduino firmware contains a simple and approximate low-level model that allows the conversion of linear and angular velocities to PWM values  and low-level control. Firmware also implements calibration and test modes, as well as sends the values ​​of the ultrasonic and light sensors to the Android.
+The Arduino firmware contains a simple and approximate low-level model (skid steer or differential), allows the conversion of linear and angular velocities to PWM values  and implements low-level control based on azimut and angular velocity measured in android. Firmware also implements calibration and test modes, as well as sends the values ​​of the ultrasonic and light sensors to the Android.
 
-### Parameters lists (adjustable from ROS using "rosparam set" commands)
+### Parameters lists 
 
+Default values are for original Skid Steer Andruino based on CIC 21-135 Six Leg Walking Gearbox Kit. 
+Parameters are adjustable from ROS using "rosparam set" command. 
+
+*  Kvel Linear velocity correction factor
+*  Komega Angular velocity correction factor
+*  Kssr Modification of the radius of the wheels, to make the Skid Steer model equivalent to the Differential model
+*  Kssb Modification of the distance between wheels, to make the Skid Steer model equivalent to the Differential model
+*  KssIccr Modification of the radius of curvature, to make the Skid Steer model equivalent to the Differential model
+*  SlopeLeft Slope of relationship between PWM and left wheel angular velocity
+*  OffsetLeft Offset of the relationship between PWM and left wheel angular speed
+*  SlopeRight Slope of relationship between PWM and rigth wheel angular velocity
+*  OffsetRighet Offset of the relationship between PWM and right wheel angular speed
+*  KpLine Constant value PID proportional for straight line movement
+*  KiLine Constant value PID integral for straight line movement
+*  KdLine Constant value PID derivative for straight line movement
+*  KpSpin Constant value PID proportional for pure spin movement
+*  KiSpin Constant value PID integral for pure spin movement
+*  KdSpin Constant value PID derivative for pure spin movement
+*  PWMAX Max PWM value
+*  PWMMIN Min PWM value
  
 
 Communication between Android and Arduino is implemented via a serial protocol.
