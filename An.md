@@ -27,9 +27,24 @@ Code implements the following **ROS nodes**:
 
 ### Topics
 
-As within a local network each topic of each robot must have a different name, the topic name begins with the term "andruino" along with the last octet of the IP address. Thus, a topic that publishes the data of a "sensor" and that runs on a mobile connected to a local network with IP 192.168.1.113 will be named /android113/senso
+As within a local network each topic of each robot must have a different name, the topic name begins with the term "andruino" along with the last octet of the IP address. Thus, a topic that publishes the data of a "sensor" and that runs on a mobile connected to a local network with IP 192.168.1.113 will be named /android113/sensor
 
-#### Subscriber topics
+#### Subscriber topics (where XXX correspont to IP address last octect)
 
+• **/cmd**, receives a message of type std_msgs/String to configure or control the robot, according to the serial character protocol between Android and Arduino. It is a general command that will affect all Andruino units connected to the same master, within the same subnet. So by executing the command rostopic pub /cmd std_msgs/String iiimmm250ww-250ww##, it will make the robot turn around its own axis.
 
+• **/andruinoXXX/cmd_vel** receives a message of type geometric_msgs/Twister that gives a linear speed and an angular speed to control the robot. So when running the command rostopic pub /andruino/cmd_vel geometric_msgs/Twist '{linear: {x: 0.15, y: 0, z: 0}, angular: {x: 0, y: 0, z: 0}}', make the robot move in a straight line.
 
+#### Publisher topics (where XXX correspont to IP address last octect )
+
+• **/andruinoXXX/azimut** returns a message of type std_msgs/String giving the values ​​of the azimuth and angular velocity (assumes ground without inclination, as is usual in interior spaces).
+
+• **/andruinoXXX/camera/camera_info** returns a message of type sensor_msgs/CameraInfo containing image information such as camera height and width in pixels.
+
+•  **/andruinoXXX/camera/image/compressed** returns a message of type sensor_msgs/CompressedImage containing the compressed android camera image. Image that can be displayed with the command rosrun image_view image_view image:=/anduinoXX/camera/image compressed as shown in the following image.
+
+ • ** /andruinoXXX/distance** returns a message of type std_msgs/String giving the values ​​of the sensors and the status of the Arduino firmware program, according to the serial character protocol. 
+      
+•  **/andruinoXXX/hc_sr04_Y**, where Y=1,2,3 returns a message of type sensor_msgs/range giving the distance to an object measured by the corresponding ultrasonic sensor Y.
+
+• 
