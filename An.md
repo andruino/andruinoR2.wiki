@@ -19,7 +19,7 @@ Code implements the following **ROS nodes**:
 
 • andruino_driver_imu: publishes the theme associated with the Android imu.
 
-• andruino_driver_odom: the false odometry is published (no hardware encoders in the wheels), obtained from the robot motion estimations (pose and angle), and the transformations associated with them.
+• andruino_driver_odom: the false odometry is published, obtained from the robot motion estimations (pose and angle), and the transformations associated with them.
 
 • andruino_driver_levels: publishes and sends to Arduino a measurement of the distance (not metric) to the origin (where the equipment was turned on) based on the power of the access points that surround the robot, it is disabled (the code is commented) because it raises consumption of the application, but it remains that way in case it becomes useful in future versions.
 
@@ -47,4 +47,10 @@ As within a local network each topic of each robot must have a different name, t
       
 •  **/andruinoXXX/hc_sr04_Y**, where Y=1,2,3 returns a message of type sensor_msgs/range giving the distance to an object measured by the corresponding ultrasonic sensor Y.
 
-• 
+• **/andruinoXXX/imu** returns a message of type sensor_msgs/Imu giving the values ​​of orientation, angular velocity and linear acceleration.
+
+• **/andruinoXXX/odom **returns a message of type nav_msgs/Odometry giving the estimated x,y and orientation values.
+
+• **/andruinoXXX/scan** returns a message of type sensor_msgs/LaserScan obtained from the union of the three ultrasonic sensors.
+
+•  **/tf** returns some transformations between the different reference systems of the robot
