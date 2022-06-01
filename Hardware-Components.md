@@ -15,4 +15,4 @@ can be replaced by any robotic base (only 4 power cables connect the base to the
 >>> * 1 Straight Female Pin Header
 >>> * 1 AAA 4 battery holder
 
-Original prices when the project was developed (2016-2017) can be found at http://wiki.ros.org/andruino
+Original prices when the project was developed (2016) can be found at http://wiki.ros.org/andruino
