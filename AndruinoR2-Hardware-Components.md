@@ -3,7 +3,7 @@
 * AndruinoR2 shield
 > * Schematic and PCB could be find in [AndruinoR2 Fritzing page](https://fritzing.org/projects/andruino)
 > * Part list 
->>  * 1 [CIC Six Leg Walking Gearbox Kit](http://www.rapidonline.com/cic-six-leg-walking-gearbox-kit-single-70-0670) Discontinued, 
+>>>  * 1 [CIC Six Leg Walking Gearbox Kit](http://www.rapidonline.com/cic-six-leg-walking-gearbox-kit-single-70-0670) Discontinued, 
 can be replaced by any robotic base (only the motor power cables connect the base to the electronics, there are no encoders)
 >>> * 1/13 [Cable channel](http://www.leroymerlin.es/fp/17326435/canaleta-) to mechanically join the base to the electronics and support the robot
 >>> * 1 [L293D H Bridge (DIP IC)](https://www.ti.com/lit/ds/symlink/l293.pdf)
