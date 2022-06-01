@@ -17,10 +17,14 @@ You should pay attention to the firewalls and security settings of your network 
 8) On the PC, execute the command "rostopic list" and the list of AndruinoR2 topics should be displayed. Execute "rostopic echo /andruinoXXX/azimut" to show the topics values (serial information about azimut and angular velocity).
 9) On the PC, execute command "rostopic pub /cmd std_msgs/String iiimmm250ww-250ww##" and the robot must rotate on its own axis
 10) To determine if the cables that connect the electronics to the motors, you must execute the following commands, and obtain the indicated movements.
->> "rostopic pub /cmd std_msgs/String iiimmm250ww0ww##" get a clockwise rotation
+>>  "rostopic pub /cmd std_msgs/String iiimmm250ww0ww##" get a clockwise rotation
+
 >> "rostopic pub /cmd std_msgs/String iiimmm0ww250ww##" get a counterclockwise rotation
+
 >> "rostopic pub /cmd std_msgs/String iiimmm250ww250ww##" get a forward movement
+
 >> "rostopic pub /cmd std_msgs/String iiimmm-250ww-250ww##" get a backward movement
+
 If the movements do not correspond to those indicated, rearrange the cables coming from the motors on the shield.
 11) 
  
