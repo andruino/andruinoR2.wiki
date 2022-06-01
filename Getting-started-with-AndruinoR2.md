@@ -9,15 +9,25 @@ You should pay attention to the firewalls and security settings of your network 
 ### First steps
 
 0) Connect PC and cellular phone mounted on the robot to the same Wifi network (IPv4)
+
 1) Get PC's IP and cellular's IP with the commands "ip address","ifconfig" or "ipconfig" or looking configurations.
+
 2) Check the connectivity between PC and Andruino mobile using the ping command.
+
 3) Execute "roscore" in a terminal on the PC.
+
 4) Wait until the command "rostopic list" return a valid response, in other terminal on the PC.
+
 5) Connects the Android to Arduino via otg cable, to power up the Arduino. When connecting Android and Arduino the robot must make a slight movement back and forth
+
 6) On Android must run automatically the andruino_driver program or ask to run it. In case it does not run automatically, run it from the mobile screen.
+
 7) On the cell phone screen it should appear asking for the IPv4 and port of the ROS master. Enter the IP of the PC noted in step 1 and press OK. Next it should show the output of the camera on the cell phone screen.
+
 8) On the PC, execute the command "rostopic list" and the list of AndruinoR2 topics should be displayed. Execute "rostopic echo /andruinoXXX/azimut", changing XXX by the correct number, to show the topics values (serial information about azimut and angular velocity).
+
 9) On the PC, execute command "rostopic pub /cmd std_msgs/String iiimmm250ww-250ww##" and the robot must rotate on its own axis
+
 10) To determine if the cables that connect the electronics to the motors, you must execute the following commands, and obtain the indicated movements.
 >> * "rostopic pub /cmd std_msgs/String iiimmm250ww0ww##" get a clockwise rotation
 
@@ -28,6 +38,7 @@ You should pay attention to the firewalls and security settings of your network 
 >> * "rostopic pub /cmd std_msgs/String iiimmm-250ww-250ww##" get a backward movement
 
 If the movements do not correspond to those indicated, rearrange the cables coming from the motors on the shield.
+
 11) On the PC, execute command "rosrun image_view image_view image:=/camera/image compressed" to view the robot (cellular phone) camera on the PC screen.
 
  
