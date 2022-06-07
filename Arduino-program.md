@@ -12,7 +12,7 @@ The Arduino firmware contains a simple and approximate low-level model (skid ste
 ### Parameters lists 
 
 Default values are for original Skid Steer Andruino based on CIC 21-135 Six Leg Walking Gearbox Kit. 
-Parameters are adjustable from ROS using "rosparam set" command. 
+Parameters are adjustable from ROS using "rosparam set /andruinoXX/KYYY" command. 
 
 *  Kvel Linear velocity correction factor
 *  Komega Angular velocity correction factor
