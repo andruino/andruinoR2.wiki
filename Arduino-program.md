@@ -36,3 +36,23 @@ Parameters are adjustable from ROS using "rosparam set /andruinoXX/KYYY" command
 ### Android - Arduino communication
 Communication between Android and Arduino is implemented via a serial protocol over OTG-Bus. Can be inspected connecting Arduino running the firmware to the Serial Monitor tool on Arduino IDE.
 
+{| class="wikitable" 
+|-
+! Start of Frame (3 bytes)
+! Type of messages<br /> 			<br />(1 byte)
+! Field 1
+! Field Separator (2 bytes)
+! …...
+! Field X
+! Field<br /> 			<br />Separator<br /> 			<br />(2 bytes)
+! End of Frame (3 bytes)
+|-
+| iii / ooo
+| aaa
+| 1.34
+| ww
+| <br />
+| 124
+| ww
+| ###
+|}
