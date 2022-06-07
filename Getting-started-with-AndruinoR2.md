@@ -42,10 +42,15 @@ If the movements do not correspond to those indicated, rearrange the cables comi
 11) On the PC, execute command "rosrun image_view image_view image:=/camera/image compressed" to view the robot (cellular phone) camera on the PC screen.
 
 12) Determine if the sign of the angular velocity is correct (right-hand rule)
+
 >> rostopic pub /andruino/cmd_vel geometry_msgs/Twist '{linear: {x: 0, y: 0, z: 0}, angular: {x: 0, y: 0, z: -1.0}}' #get a clockwise rotation
+
 >> rostopic pub /andruino/cmd_vel geometry_msgs/Twist '{linear: {x: 0, y: 0, z: 0}, angular: {x: 0, y: 0, z: 1.0}}' #get a counterclockwise rotation
+
 >> rostopic pub /andruino/cmd_vel geometry_msgs/Twist '{linear: {x: 1, y: 0, z: 0}, angular: {x: 0, y: 0, z: 0}}' #get a straight forward movement
+
 >> rostopic pub /andruino/cmd_vel geometry_msgs/Twist '{linear: {x: -1, y: 0, z: 0}, angular: {x: 0, y: 0, z: 0}}' #get a straight backward movement
+
 
 To guarantee the correct movement, you must enter the parameters of the platform you are using, carry out the calibration tests and define the appropriate parameters.
 
