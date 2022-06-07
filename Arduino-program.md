@@ -31,6 +31,8 @@ Parameters are adjustable from ROS using "rosparam set /andruinoXX/KYYY" command
 *  KdSpin Constant value PID derivative for pure spin movement
 *  PWMAX Max PWM value
 *  PWMIN Min PWM value
+
+Example: command "rosparam set /andruinoXX/KpLine 350.0" sets a value of 350 for the proportional pid constant for straight line motion
  
 
 ### Android - Arduino communication
@@ -42,7 +44,7 @@ General message structure:
 |----------------------------|-------------------------------|-------------|-----------------------------|--------|-----------|---------------------------------|--------------------------|
 |  			iii / ooo 		                |  			aaa 		                         |  			1.34 		      |  			ww 		                        |  			   			 		  |  			124 		     |  			ww 		                            |  			### 		                    |
 
-Message example: iiimmm250ww250ww## (it applies value 250 to PWM in both DC-motors. It is possible to send that messages directly form ROS using the command "rostopic pub /cmd std_msgs/String iiimmm250ww250ww##")
+Message example: iiimmm250ww250ww## (it applies value 250 to PWM in both DC-motors)
 
 #### Start of Frame
 * iii from Android to Arduino  
@@ -58,6 +60,8 @@ Message example: iiimmm250ww250ww## (it applies value 250 to PWM in both DC-moto
 * ttt sets a test or operating mode
 * sss returns to Android the value of the sensors and status of Arduino
 
+Example: Command "rostopic pub /cmd std_msgs/String iiimmm250ww250ww##" causes the robot to move forward
+
 ### Test modes 
 
 * 001 Stops the motors and resets the state.
@@ -72,4 +76,4 @@ Message example: iiimmm250ww250ww## (it applies value 250 to PWM in both DC-moto
 * 014 Describes a semicircular path to adjust linear and angular speeds in curved motion.
 * 017 Pronounce a sentence in English.
  
-Example: Command rostopic pub /cmd std_msgs/String iiittt017ww"Hello world"ww## causes the robot to pronounce the phrase "hello world"
+Example: Command 2rostopic pub /cmd std_msgs/String iiittt017ww"Hello world"ww##" causes the robot to pronounce the phrase "hello world"
