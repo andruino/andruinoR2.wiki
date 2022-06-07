@@ -41,3 +41,35 @@ General message structure:
 |  			Start of Frame (3 bytes) 		 |  			Type of messages  			 (1 byte) 		 |  			Field 1  			 		 |  			Field Separator (2 bytes) 		 |  			…... 		 |  			Field X 		 |  			Field  			 Separator  			 (2 bytes) 		 |  			End of Frame (3 bytes) 		 |
 |----------------------------|-------------------------------|-------------|-----------------------------|--------|-----------|---------------------------------|--------------------------|
 |  			iii / ooo 		                |  			aaa 		                         |  			1.34 		      |  			ww 		                        |  			   			 		  |  			124 		     |  			ww 		                            |  			### 		                    |
+
+Message example: iiimmm250ww250ww## (it applies value 250 to PWM in both DC-motors. It is possible to send that messages directly form ROS using the command "rostopic pub /cmd std_msgs/String iiimmm250ww250ww##")
+
+#### Start of Frame
+* iii from Android to Arduino  
+* ooo from Arduino to Android
+
+#### Type of messages
+* aaa transmits azimuth values ​​and angular velocity
+* bbb transmits values ​​associated with the access points that surround the robot
+* ccc returns information from the Arduino to the Android in test mode, for debugging or other uses.
+* kkk speed command (in Twist format), control command in ROS
+* mmm applies a PWM value to the motors
+* ppp command to modify the parameters of the robot or controller model
+* ttt sets a test or operating mode
+* sss returns to Android the value of the sensors and status of Arduino
+
+### Test modes 
+
+* 001 Stops the motors and resets the state.
+* 002 Loitering without crashing using ultrasonic sensors (mode off).
+* 003 With no prior knowledge of the world, he learns and orients himself to the light, using the LDRs (mode off).
+* 004 Obtain experimentally the relationship between angular velocity and PWM values.
+* 006 It moves in a straight line with PID orientation control. 
+* 007 Linear velocity calibration using the front ultrasonic sensor. The robot must be facing perpendicular to a straight wall.
+* 010 Get the maximum angular velocity.
+* 011 Pure spin calibration using a 180 degree spin.
+* 012 Stops the motors, resets the status and resets fake odometry.
+* 014 Describes a semicircular path to adjust linear and angular speeds in curved motion.
+* 017 Pronounce a sentence in English.
+ 
+Example: Command rostopic pub /cmd std_msgs/String iiittt017ww"Hello world"ww## causes the robot to pronounce the phrase "hello world"
